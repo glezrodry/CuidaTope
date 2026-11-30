@@ -1,0 +1,109 @@
+{
+  "version": "2026-08",
+  "resolution": "ARCA Actualización Semestral IPC (+16,8%) — Vigente Agosto 2026 a Enero 2027",
+  "validFrom": "2026-08-01",
+  "validTo": "2027-01-31",
+  "nextRecategorizationDeadline": "2027-02-05",
+  "unitPriceCapARS": 716840.77,
+  "categories": [
+    {
+      "code": "A",
+      "annualRevenueCap": 12009410.45,
+      "maxSurfaceM2": 30,
+      "maxEnergyKwh": 3330,
+      "maxAnnualRent": 2792886.15,
+      "monthlyFeeServices": 49527.18,
+      "monthlyFeeGoods": 49527.18
+    },
+    {
+      "code": "B",
+      "annualRevenueCap": 17595182.74,
+      "maxSurfaceM2": 45,
+      "maxEnergyKwh": 5000,
+      "maxAnnualRent": 2792886.15,
+      "monthlyFeeServices": 56379.08,
+      "monthlyFeeGoods": 56379.08
+    },
+    {
+      "code": "C",
+      "annualRevenueCap": 24670494.31,
+      "maxSurfaceM2": 60,
+      "maxEnergyKwh": 6700,
+      "maxAnnualRent": 3816944.41,
+      "monthlyFeeServices": 66020.12,
+      "monthlyFeeGoods": 64530.58
+    },
+    {
+      "code": "D",
+      "annualRevenueCap": 30628651.43,
+      "maxSurfaceM2": 85,
+      "maxEnergyKwh": 10000,
+      "maxAnnualRent": 3816944.41,
+      "monthlyFeeServices": 84612.93,
+      "monthlyFeeGoods": 82564.81
+    },
+    {
+      "code": "E",
+      "annualRevenueCap": 36028231.33,
+      "maxSurfaceM2": 110,
+      "maxEnergyKwh": 13000,
+      "maxAnnualRent": 4841002.66,
+      "monthlyFeeServices": 119811.45,
+      "monthlyFeeGoods": 108267.51
+    },
+    {
+      "code": "F",
+      "annualRevenueCap": 45151659.41,
+      "maxSurfaceM2": 150,
+      "maxEnergyKwh": 16500,
+      "maxAnnualRent": 4841002.66,
+      "monthlyFeeServices": 150784.21,
+      "monthlyFeeGoods": 129930.65
+    },
+    {
+      "code": "G",
+      "annualRevenueCap": 53995798.87,
+      "maxSurfaceM2": 200,
+      "maxEnergyKwh": 20000,
+      "maxAnnualRent": 5771965.00,
+      "monthlyFeeServices": 230312.94,
+      "monthlyFeeGoods": 158815.05
+    },
+    {
+      "code": "H",
+      "annualRevenueCap": 81924660.37,
+      "maxSurfaceM2": 200,
+      "maxEnergyKwh": 20000,
+      "maxAnnualRent": 8378658.00,
+      "monthlyFeeServices": 522706.68,
+      "monthlyFeeGoods": 317895.01
+    },
+    {
+      "code": "I",
+      "annualRevenueCap": 91699761.90,
+      "maxSurfaceM2": 200,
+      "maxEnergyKwh": 20000,
+      "maxAnnualRent": 8378658.00,
+      "monthlyFeeServices": 963747.86,
+      "monthlyFeeGoods": 474992.78
+    },
+    {
+      "code": "J",
+      "annualRevenueCap": 105012519.20,
+      "maxSurfaceM2": 200,
+      "maxEnergyKwh": 20000,
+      "maxAnnualRent": 8378658.00,
+      "monthlyFeeServices": 1167299.76,
+      "monthlyFeeGoods": 580793.69
+    },
+    {
+      "code": "K",
+      "annualRevenueCap": 126610838.75,
+      "maxSurfaceM2": 200,
+      "maxEnergyKwh": 20000,
+      "maxAnnualRent": 8378658.00,
+      "monthlyFeeServices": 1614446.04,
+      "monthlyFeeGoods": 702103.24
+    }
+  ]
+}
